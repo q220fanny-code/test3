@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>數位學習平台</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .card { transition: transform 0.2s; }
+        .card:hover { transform: translateY(-5px); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen p-4 md:p-8">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-10 text-center">
+            <h1 class="text-4xl font-bold text-blue-600 mb-2">數位學習中心</h1>
+            <p class="text-gray-600">請選擇下方的學習資源進行練習</p>
+        </header>
+
+        <main class="grid gap-6 md:grid-cols-3">
+            <!-- 重組句子 -->
+            <div class="card bg-white p-6 rounded-xl shadow-md border-t-4 border-blue-500">
+                <h2 class="text-xl font-semibold mb-4">語文練習</h2>
+                <p class="text-gray-500 mb-6 text-sm">提升語法結構與邏輯能力</p>
+                <a href="https://share.gemini.google/QVhm773s5yXK" target="_blank" 
+                   class="block w-full text-center bg-blue-500 text-white py-2 rounded-lg hover:bg-blue-600 transition">
+                   重組句子
+                </a>
+            </div>
+
+            <!-- 填空測驗 -->
+            <div class="card bg-white p-6 rounded-xl shadow-md border-t-4 border-green-500">
+                <h2 class="text-xl font-semibold mb-4">綜合測驗</h2>
+                <p class="text-gray-500 mb-6 text-sm">檢測你的知識掌握程度</p>
+                <a href="https://share.gemini.google/dLPZuXCw8Avf" target="_blank" 
+                   class="block w-full text-center bg-green-500 text-white py-2 rounded-lg hover:bg-green-600 transition">
+                   填空測驗
+                </a>
+            </div>
+
+            <!-- 互動遊戲 -->
+            <div class="card bg-white p-6 rounded-xl shadow-md border-t-4 border-yellow-500">
+                <h2 class="text-xl font-semibold mb-4">寓教於樂</h2>
+                <p class="text-gray-500 mb-6 text-sm">透過遊戲強化學習效果</p>
+                <a href="https://share.gemini.google/M5WWz8h9m90c" target="_blank" 
+                   class="block w-full text-center bg-yellow-500 text-white py-2 rounded-lg hover:bg-yellow-600 transition">
+                   互動遊戲
+                </a>
+            </div>
+        </main>
+
+        <footer class="mt-12 text-center text-gray-400 text-sm">
+            &copy; 2026 數位學習平台 - 快樂學習，持續成長
+        </footer>
+    </div>
+</body>
+</html>
